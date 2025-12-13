@@ -5,7 +5,7 @@ public class days {
         Scanner sc = new Scanner(System.in);
 
         int num;
-        System.out.println("Enter no. 1-7 to find the day: ");
+        System.out.println("Enter no. 1-7 to find the days: ");
             num = sc.nextInt();
             switch (num){
                 case 1:
